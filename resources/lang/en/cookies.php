@@ -1,0 +1,20 @@
+<?php
+return [
+  'banner_text' => 'We use cookies to improve your experience, analyze traffic, and for marketing. See our :privacy.',
+  'privacy_policy' => 'Privacy Policy',
+  'accept' => 'Accept all',
+  'reject' => 'Reject non-essential',
+  'customize' => 'Customize',
+  'preferences_title' => 'Cookie Preferences',
+  'preferences_intro' => 'Choose which cookies to allow. You can change this anytime.',
+  'cat_necessary' => 'Necessary',
+  'cat_necessary_desc' => 'Required for basic site functionality. Always on.',
+  'cat_analytics' => 'Analytics',
+  'cat_analytics_desc' => 'Helps us understand how the site is used.',
+  'cat_marketing' => 'Marketing',
+  'cat_marketing_desc' => 'Used to personalize ads and measure performance.',
+  'save_preferences' => 'Save preferences',
+  'accept_all' => 'Accept all',
+  'close' => 'Close',
+  'manage_link' => 'Manage cookies',
+];

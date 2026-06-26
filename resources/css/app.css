@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: light; }
+
+
+@layer components {
+    /* Light mode only (html does NOT have .dark) */
+    :root:not(.dark) .btn-signin {
+        background-color: #dcdcdc5c !important;
+        color: #000 !important;
+    }
+
+    /* Light mode only (html does NOT have .dark) */
+    :root:not(.dark) .btn-signin span{
+        color: #000 !important;
+    }
+    :root:not(.dark) .btn-signin:hover {
+        background-color: #e6e6e680 !important; /* a touch darker on hover */
+    }
+
+    /* Dark mode keeps your brand look (adjust to your palette) */
+    :root.dark .btn-signin {
+        background-color: #6366f1 !important; /* ~ brand-500 */
+        color: #fff !important;
+    }
+    :root.dark .btn-signin:hover {
+        background-color: #4f46e5 !important; /* ~ brand-600 */
+    }
+
+    /* Light mode (no .dark on <html>) */
+    :root:not(.dark) .flex  button{
+        color: #000 !important;
+    }
+    :root:not(.dark) .flex  button:hover {
+        background-color: #e6e6e680 !important;
+    }
+
+
+
+    /* Hide the real checkbox */
+    :root:not(.dark) #bg-black svg {
+        background-color: black !important;
+    }
+
+
+
+}
+
+.sticky {
+    position: relative !important;
+}
+
+
+/* Tailwind can't generate rgba inline easily, so we apply via class */
+.allow-btn {
+  background: rgba(96, 204, 100, .1);
+  color: #60cc64;
+}
+.allow-btn:hover {
+  background: rgba(96, 204, 100, .2);
+}
+
+.block-btn {
+  background: rgba(255, 123, 140, .1);
+  color: #ff7b8c;
+}
+.block-btn:hover {
+  background: rgba(255, 123, 140, .2);
+}
+
+
+/* Circular spinner (Tailwind-like) */
+.loader {
+  border: 3px solid rgba(0,0,0,.08);
+  border-top-color: #2563eb; /* blue-600 */
+  border-radius: 9999px;
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Skeleton shimmer */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: #f1f5f9; /* slate-100 */
+}
+.skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent);
+  animation: shimmer 1.2s infinite;
+}
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
